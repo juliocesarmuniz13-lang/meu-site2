@@ -1,0 +1,133 @@
+:root{
+    --main-color: #914a8d;
+    --black: #000000;
+    --bg: #000000;
+    --border:0.1rem solid rgba(255, 255, 255, 0.4);
+    --font-size: 10px;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+ font-family: "Roboto Condensed", sans-serif;
+    transition: 0.3s linear;
+}
+
+body{
+    background-color: var(--bg);
+}
+
+section{
+    padding: 3rem 2rem;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;    
+    right: 0;
+    z-index: 99;
+    border-bottom: var(--border);
+    background-color: var(--bg);
+}
+
+.header section{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+    padding-bottom: 1.4rem;
+    }
+
+  .navbar a {
+    margin: 0 1rem;
+   font-size: 1.7rem;
+   color:aliceblue;
+  }
+
+    .navbar a:hover {
+        color: var(--main-color);
+        border-bottom: var(--border);
+        padding-bottom: 0.5rem;
+        font-size: 1.8rem;
+    }
+
+    .divpai{
+    background-image: url(https://i.ibb.co/t41TrTy/home-img.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    }
+
+    .divpai section{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+    }
+    .divfilha{
+        max-width: 65rem;
+    }
+
+    .divfilha h2{
+        font-size: 4rem;
+        color: #fff;
+    }
+
+    .divfilha p{
+        font-size: 2rem;
+        color: #fff;
+        font-weight: 100;
+        line-height: 1.8;
+        padding: 1rem 0;
+    }
+
+.title{
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--main-color);
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+}
+
+.sobre .divfilha2 .imagem{
+    display: flex;
+    align-items: center;
+    background: var(--black);
+    gap: 1.5rem;
+    margin:0;
+}
+
+.sobre .divfilha2 .imagem .texto{
+    padding: 1.5rem;
+}
+
+.sobre .divfilha2 .imagem .texto h2{
+    font-size: 2rem;
+    color: #1af306;
+}
+
+.sobre .divfilha2 .imagem .texto p{
+    font-size: 1rem;
+    color: #fff;
+    line-height: 1.5;
+    padding: 1rem 0;
+}
+
+.btn{
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background-color: var(--main-color);
+    color: #fff;
+    font-size: 1.2rem;
+    border-radius: 0.5rem;
+    margin-top: 1rem;
+    alling-itens: center;
+}
+
